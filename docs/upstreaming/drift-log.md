@@ -7,13 +7,13 @@ rebase a branch onto the new upstream tip (see
 `conventions.md`'s automation-composition note — this workflow
 never rebases anything itself).
 
-Last run: 2026-12-21 17:39 UTC, upstream/master @ 82a74eabe1b67fd5ad99da1db8f086784eb50e36
+Last run: 2026-12-28 18:42 UTC, upstream/master @ 7c2aaad65e8bda92314c945085fb425d877fc4ba
 
 | Branch | Applies clean onto upstream/master? | Upstream commits since fork point | Files upstream touched that this branch also touches | Last checked |
 | --- | --- | --- | --- | --- |
-| `upstream-feat-local-file-source` | yes | 78 | 1 file(s) | 2026-12-21 |
-| `upstream-fix-frontend-searchable-the` | yes | 79 | 0 file(s) | 2026-12-21 |
-| `upstream-fix-image-cdn-cors` | yes | 80 | 0 file(s) | 2026-12-21 |
-| `upstream-fix-pdf-canvas-preview` | **no** — conflicts | 80 | 4 file(s) | 2026-12-21 |
-| `upstream-fix-pdf-eager-wasm-load` | **no** — conflicts | 80 | 2 file(s) | 2026-12-21 |
-| `upstream-fix-pdf-thumbnail-worker-route` | yes | 80 | 0 file(s) | 2026-12-21 |
+| `upstream-feat-local-file-source` | **no** — conflicts | 155 | 5 file(s) | 2026-12-28 |
+| `upstream-fix-frontend-searchable-the` | yes | 156 | 0 file(s) | 2026-12-28 |
+| `upstream-fix-image-cdn-cors` | **no** — conflicts | 157 | 1 file(s) | 2026-12-28 |
+| `upstream-fix-pdf-canvas-preview` | **no** — conflicts | 157 | 5 file(s) | 2026-12-28 |
+| `upstream-fix-pdf-eager-wasm-load` | **no** — conflicts | 157 | 2 file(s) | 2026-12-28 |
+| `upstream-fix-pdf-thumbnail-worker-route` | yes | 157 | 0 file(s) | 2026-12-28 |
