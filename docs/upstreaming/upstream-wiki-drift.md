@@ -1,6 +1,6 @@
 # Upstream wiki drift
 
-<!-- last-seen-sha: 43a8eedcd21c2b16a48ef74ba5e7f9f5aba27f49 -->
+<!-- last-seen-sha: abf4a7878c1ad68fe99acb457a9786f491477074 -->
 
 Weekly, automated **detection only** comparison of
 [chilli-axe/mpc-autofill's wiki](https://github.com/chilli-axe/mpc-autofill/wiki)
@@ -36,7 +36,7 @@ after it does.
 | [XML-Schema-Specification](https://github.com/chilli-axe/mpc-autofill/wiki/XML-Schema-Specification)                     | 2026-01-24            | `af06fe2` |
 | [\_Footer](https://github.com/chilli-axe/mpc-autofill/wiki/_Footer)                                                      | 2023-05-31            | `03a205a` |
 
-Last checked: 2026-12-21
+Last checked: 2026-12-28
 
 | Page                                                                                                                     | Last changed upstream | Commit    |
 | ------------------------------------------------------------------------------------------------------------------------ | --------------------- | --------- |
@@ -53,12 +53,12 @@ Last checked: 2026-12-21
 
 | Page | Last changed upstream | Commit |
 |---|---|---|
-| [Backend](https://github.com/chilli-axe/mpc-autofill/wiki/Backend) | 2025-05-29 | `27ea820` |
+| [Backend](https://github.com/chilli-axe/mpc-autofill/wiki/Backend) | 2026-12-26 | `abf4a78` |
 | [Desktop-Tool](https://github.com/chilli-axe/mpc-autofill/wiki/Desktop-Tool) | 2026-01-24 | `098da5f` |
 | [Frontend](https://github.com/chilli-axe/mpc-autofill/wiki/Frontend) | 2025-08-23 | `e6f2c03` |
-| [GitHub Repo Configuration](https://github.com/chilli-axe/mpc-autofill/wiki/GitHub%20Repo%20Configuration) | 2026-04-06 | `62f7a36` |
+| [GitHub Repo Configuration](https://github.com/chilli-axe/mpc-autofill/wiki/GitHub%20Repo%20Configuration) | 2026-12-23 | `7a51d50` |
 | [Google-Scripts](https://github.com/chilli-axe/mpc-autofill/wiki/Google-Scripts) | 2026-06-16 | `43a8eed` |
-| [Home](https://github.com/chilli-axe/mpc-autofill/wiki/Home) | 2026-01-24 | `098da5f` |
+| [Home](https://github.com/chilli-axe/mpc-autofill/wiki/Home) | 2026-12-26 | `abf4a78` |
 | [Image-CDN-Google-Drive-Credentials](https://github.com/chilli-axe/mpc-autofill/wiki/Image-CDN-Google-Drive-Credentials) | 2026-06-13 | `ad90993` |
 | [Overview](https://github.com/chilli-axe/mpc-autofill/wiki/Overview) | 2025-03-30 | `fd24c69` |
 | [XML-Schema-Specification](https://github.com/chilli-axe/mpc-autofill/wiki/XML-Schema-Specification) | 2026-01-24 | `af06fe2` |
